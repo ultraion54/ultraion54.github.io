@@ -1,0 +1,797 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>午夜琪棋视频_午夜琪棋视频原创短片_午夜琪棋视频创作者社区</title>
+<meta name="description" content="午夜琪棋视频官方主页，专注都市夜景短片与生活影像创作，提供原创作品、幕后解析、创作者专访与会员社区，探索午夜时分的影像故事。">
+<meta name="keywords" content="午夜琪棋视频,原创短片,夜景影像,影像创作,创作者社区">
+<meta name="author" content="午夜琪棋视频">
+<link rel="canonical" href="https://www.wuyeqiqi.example/">
+<meta property="og:title" content="午夜琪棋视频_午夜琪棋视频原创短片_午夜琪棋视频创作者社区">
+<meta property="og:description" content="午夜琪棋视频官方主页，专注都市夜景短片与生活影像创作，提供原创作品、幕后解析、创作者专访与会员社区。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#3b3fa6;
+  --brand-2:#5c6ee0;
+  --accent:#e0578c;
+  --accent-soft:#fbe6ef;
+  --ink:#1b1d33;
+  --ink-2:#4a4f6b;
+  --ink-3:#767c98;
+  --bg:#f5f6fc;
+  --card:#ffffff;
+  --line:#e2e5f2;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(38,42,92,.10);
+  --maxw:1160px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.container{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:clamp(16px,4vw,32px)}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;border-radius:0 0 8px 0;z-index:200}
+.skip-link:focus{left:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(245,246,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:18px;min-height:68px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;color:var(--ink);letter-spacing:.5px}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.nav{margin-left:auto}
+.nav ul{list-style:none;display:flex;gap:6px;margin:0;padding:0}
+.nav a{
+  display:block;padding:8px 13px;border-radius:9px;color:var(--ink-2);
+  font-size:.94rem;font-weight:500;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e9ebfa;color:var(--brand);text-decoration:none}
+.nav a:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:8px 12px;font-size:.9rem;color:var(--ink);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.header-cta{
+  background:var(--brand);color:#fff;padding:9px 18px;border-radius:10px;
+  font-size:.9rem;font-weight:600;transition:background .2s,transform .2s;
+}
+.header-cta:hover{background:#2f3390;text-decoration:none;transform:translateY(-1px)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(1100px 420px at 12% -10%,rgba(224,87,140,.42),transparent 60%),
+    radial-gradient(900px 460px at 90% 0%,rgba(92,110,224,.55),transparent 60%),
+    linear-gradient(140deg,#22264f 0%,#2b2f66 45%,#3b3fa6 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(rgba(255,255,255,.16) 1px,transparent 1px);
+  background-size:34px 34px;opacity:.5;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,5vw,56px);
+  align-items:center;padding-block:clamp(48px,8vw,96px);
+}
+.hero-badge{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:5px 14px;border-radius:999px;font-size:.82rem;letter-spacing:.5px;margin-bottom:18px;
+}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.85rem);font-weight:800;letter-spacing:.5px}
+.hero h1 span{color:#ffd0e2}
+.hero-lead{color:#dfe2f7;font-size:clamp(.95rem,1.6vw,1.06rem);max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{
+  display:inline-block;padding:12px 26px;border-radius:11px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(224,87,140,.35)}
+.btn-primary:hover{background:#cf4479;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-stats{display:flex;gap:clamp(16px,4vw,42px);margin-top:38px;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.45rem;color:#fff}
+.hero-stats small{color:#c3c8ea;font-size:.82rem}
+.hero-media{position:relative}
+.hero-media img{
+  border-radius:20px;border:1px solid rgba(255,255,255,.22);box-shadow:0 24px 60px rgba(0,0,0,.38);
+  aspect-ratio:4/3;object-fit:cover;
+}
+.hero-media figcaption{
+  position:absolute;left:14px;bottom:14px;right:14px;background:rgba(20,22,48,.72);
+  color:#e8eaf9;font-size:.8rem;padding:8px 12px;border-radius:10px;backdrop-filter:blur(6px);
+}
+
+/* section common */
+section{padding-block:clamp(44px,7vw,84px)}
+.section-head{max-width:720px;margin-bottom:clamp(24px,4vw,42px)}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:10px;
+}
+.section-head h2{font-size:clamp(1.35rem,3vw,1.9rem);font-weight:800;color:var(--ink)}
+.section-head p{color:var(--ink-2);margin-bottom:0}
+.bg-white{background:var(--card)}
+
+/* story / about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,52px);align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover}
+.about-body h2{font-size:clamp(1.35rem,3vw,1.85rem)}
+.about-body p{color:var(--ink-2)}
+.chip-row{display:flex;flex-wrap:wrap;gap:9px;margin-top:8px;padding:0;list-style:none}
+.chip-row li{
+  background:#eaecfb;color:var(--brand);font-size:.84rem;font-weight:600;
+  padding:5px 13px;border-radius:999px;
+}
+
+/* works grid */
+.works-toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:26px}
+.filter-btn{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:7px 16px;font-size:.87rem;color:var(--ink-2);cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.works-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:clamp(16px,2.6vw,26px)}
+.work-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.work-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9ceef}
+.work-card img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s}
+.work-card:hover img{transform:scale(1.04)}
+.work-body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.work-tag{font-size:.76rem;font-weight:700;color:var(--accent);letter-spacing:1px}
+.work-body h3{font-size:1.05rem;margin:6px 0 8px}
+.work-body p{font-size:.9rem;color:var(--ink-2);flex:1;margin-bottom:14px}
+.work-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.82rem;color:var(--ink-3);border-top:1px dashed var(--line);padding-top:12px}
+.like-btn{
+  background:var(--accent-soft);border:1px solid #f3cddd;color:#b83a6b;
+  border-radius:999px;padding:4px 12px;font-size:.82rem;font-weight:600;cursor:pointer;
+  transition:background .2s,color .2s,transform .15s;
+}
+.like-btn:hover{background:#f8d6e5}
+.like-btn[aria-pressed="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.like-btn:active{transform:scale(.94)}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{
+  content:"";position:absolute;left:13px;top:6px;bottom:6px;width:2px;
+  background:linear-gradient(var(--brand-2),var(--accent));border-radius:2px;
+}
+.timeline li{position:relative;padding:0 0 26px 46px}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:6px;top:6px;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline time{font-size:.8rem;font-weight:700;color:var(--accent);letter-spacing:1px}
+.timeline h3{font-size:1.02rem;margin:4px 0 6px}
+.timeline p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* interview */
+.interview-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(18px,3vw,28px)}
+.interview-card{
+  background:linear-gradient(160deg,#ffffff,#eef0fc);
+  border:1px solid var(--line);border-radius:var(--radius);padding:26px;
+  transition:box-shadow .25s,transform .25s;
+}
+.interview-card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.interview-card img{width:64px;height:64px;border-radius:50%;object-fit:cover;margin-bottom:14px;border:3px solid #fff;box-shadow:0 4px 14px rgba(38,42,92,.18)}
+.interview-card h3{font-size:1.03rem;margin-bottom:2px}
+.interview-role{font-size:.82rem;color:var(--brand);font-weight:600;margin-bottom:12px}
+.interview-card blockquote{margin:0;font-size:.92rem;color:var(--ink-2);border-left:3px solid var(--accent);padding-left:14px}
+
+/* faq */
+.faq{max-width:820px;margin-inline:auto}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:14px;
+  background:none;border:none;text-align:left;cursor:pointer;
+  padding:16px 20px;font-size:.98rem;font-weight:600;color:var(--ink);font-family:inherit;
+}
+.faq-q:hover{background:#f7f8fe}
+.faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px}
+.faq-q .plus{
+  flex:none;width:24px;height:24px;border-radius:50%;background:#eaecfb;color:var(--brand);
+  display:grid;place-items:center;font-size:1rem;transition:transform .25s,background .25s;
+}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{padding:0 20px 16px;margin:0;font-size:.93rem;color:var(--ink-2)}
+
+/* join */
+.join{
+  background:
+    radial-gradient(700px 300px at 88% 0%,rgba(224,87,140,.35),transparent 60%),
+    linear-gradient(120deg,#262a5c,#3b3fa6);
+  color:#fff;border-radius:22px;padding:clamp(28px,5vw,52px);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(22px,4vw,40px);align-items:center;
+}
+.join h2{color:#fff;font-size:clamp(1.3rem,3vw,1.8rem)}
+.join p{color:#dfe2f7}
+.join-form{display:flex;flex-wrap:wrap;gap:10px}
+.join-form input{
+  flex:1 1 200px;min-width:0;padding:12px 16px;border-radius:10px;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.1);color:#fff;font-size:.95rem;font-family:inherit;
+}
+.join-form input::placeholder{color:#c8cdf0}
+.join-form input:focus{outline:2px solid #ffd0e2;outline-offset:1px;background:rgba(255,255,255,.16)}
+.join-form button{flex:none}
+.form-msg{font-size:.85rem;color:#ffd0e2;margin:10px 0 0;min-height:1.2em}
+
+/* footer */
+.site-footer{background:#1d2044;color:#b9bfe0;padding-block:clamp(36px,6vw,60px) 28px;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:clamp(20px,4vw,40px)}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:14px}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:8px}
+.site-footer a{color:#b9bfe0}
+.site-footer a:hover{color:#fff;text-decoration:none}
+.footer-logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:1.05rem;margin-bottom:12px}
+.footer-bottom{
+  margin-top:34px;padding-top:18px;border-top:1px solid rgba(255,255,255,.13);
+  display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:.82rem;color:#8f95bd;
+}
+
+/* toast & back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:11px 22px;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:300;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(59,63,166,.4);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .2s;z-index:200;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.to-top:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding-block:clamp(40px,7vw,72px)}
+  .hero-media{order:-1;max-width:560px}
+  .about-grid{grid-template-columns:1fr}
+  .join{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;margin-left:auto}
+  .header-cta{display:none}
+  .nav{
+    margin-left:0;width:100%;display:none;order:3;
+    border-top:1px solid var(--line);padding-top:10px;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:2px}
+  .nav a{padding:11px 13px}
+  .hero-stats{gap:22px}
+  .works-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-bottom{justify-content:flex-start}
+  .to-top{right:14px;bottom:16px}
+}
+@media (max-width:480px){
+  body{font-size:15px}
+  .hero h1{letter-spacing:0}
+  .btn{padding:11px 20px;font-size:.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="午夜琪棋视频首页">
+      <span class="logo-mark" aria-hidden="true">琪</span>
+      <span>午夜琪棋视频</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">菜单</button>
+    <nav class="nav" id="site-nav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#works">影像作品</a></li>
+        <li><a href="#journey">创作历程</a></li>
+        <li><a href="#voices">创作者说</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入社区</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#join">订阅更新</a>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-badge">都市夜景影像 · 原创短片工作室</span>
+        <h1 id="hero-title">午夜琪棋视频：把<span>午夜时分</span>的城市光影，剪成可被记住的短片</h1>
+        <p class="hero-lead">午夜琪棋视频是一支专注夜间城市叙事的影像团队。我们用低成本设备、真实街景与细腻剪辑，记录熄灯之后仍然醒着的人、街与故事，让每一段深夜影像都拥有温度与呼吸。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览作品</a>
+          <a class="btn btn-ghost" href="#about">了解团队</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>126</b><small>部原创短片</small></div>
+          <div><b>48</b><small>个城市夜景</small></div>
+          <div><b>9.2万</b><small>社区观众</small></div>
+          <div><b>7 年</b><small>持续创作</small></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1200&q=70" alt="午夜琪棋视频团队拍摄的城市午夜街景与霓虹灯光" loading="eager" width="1200" height="900">
+        <figcaption>午夜琪棋视频 · 夜间街景拍摄现场</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="container about-grid">
+      <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1100&q=70" alt="午夜琪棋视频的剪辑工作台与夜间素材整理" loading="lazy" width="1100" height="756">
+      <div class="about-body">
+        <span class="eyebrow">About Midnight Qiqi</span>
+        <h2 id="about-title">午夜琪棋视频在做什么</h2>
+        <p>午夜琪棋视频起步于一条十分钟的夜市回家路。我们相信，午夜并不是一天的结束，而是城市另一种表情的开始：收摊的摊主、刚下夜班的护士、加班后走进便利店的程序员，他们的动作与神情，构成了最有质感的影像素材。</p>
+        <p>团队坚持三条原则：真实场景优先、自然光与路灯为主、剪辑服务于情绪。我们不追求宏大叙事，而是把镜头对准三五分钟里能说清的一件小事，让午夜琪棋视频的每部作品都有明确的落点。</p>
+        <ul class="chip-row">
+          <li>夜间现实主义</li>
+          <li>城市观察</li>
+          <li>手持跟拍</li>
+          <li>环境声设计</li>
+          <li>极简器材</li>
+          <li>人物短片</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" class="bg-white" aria-labelledby="works-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Selected Works</span>
+        <h2 id="works-title">午夜琪棋视频精选影像作品</h2>
+        <p>以下为团队近两年较受关注的短片与系列企划。可按类型筛选，查看每部作品的简介、拍摄地与方法说明。</p>
+      </div>
+      <div class="works-toolbar" role="group" aria-label="作品类型筛选">
+        <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" type="button" data-filter="street" aria-pressed="false">街头纪实</button>
+        <button class="filter-btn" type="button" data-filter="people" aria-pressed="false">人物短片</button>
+        <button class="filter-btn" type="button" data-filter="essay" aria-pressed="false">光影随笔</button>
+      </div>
+      <div class="works-grid" id="works-grid">
+        <article class="work-card" data-cat="street">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="午夜琪棋视频街头纪实作品中的城市高楼夜景" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="work-tag">街头纪实</span>
+            <h3>《凌晨四点的便利店》</h3>
+            <p>以一间二十四小时便利店的门口为固定机位，记录四点到五点之间来往的十二位夜行者，全片仅用环境声与字幕推进。</p>
+            <div class="work-meta">
+              <span>时长 06:12</span>
+              <button class="like-btn" type="button" data-likes="342" aria-pressed="false">♡ 342</button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-cat="people">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=70" alt="午夜琪棋视频人物短片中夜班工作者的侧影" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="work-tag">人物短片</span>
+            <h3>《夜班护士的三公里》</h3>
+            <p>跟随一位护士走下夜班后的三公里回家路，镜头保持在她侧后方一米，用步行节奏讲完一次安静的自我对话。</p>
+            <div class="work-meta">
+              <span>时长 08:40</span>
+              <button class="like-btn" type="button" data-likes="518" aria-pressed="false">♡ 518</button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-cat="essay">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="午夜琪棋视频光影随笔中的夜色天际线与城市灯光" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="work-tag">光影随笔</span>
+            <h3>《路灯与雨的分界线》</h3>
+            <p>把雨夜路灯下的光斑当作主角，用长焦压缩车流与行人，形成一段没有对白、只有色彩层次的夜间实验影像。</p>
+            <div class="work-meta">
+              <span>时长 04:05</span>
+              <button class="like-btn" type="button" data-likes="271" aria-pressed="false">♡ 271</button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-cat="street">
+          <img src="https://images.unsplash.com/photo-1493514789931-586cb221d7a7?auto=format&fit=crop&w=800&q=70" alt="午夜琪棋视频拍摄的深夜街头小吃摊与暖色灯光" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="work-tag">街头纪实</span>
+            <h3>《收摊前的最后十分钟》</h3>
+            <p>镜头只拍一个动作：摊主如何把一天的桌椅收回车上。重复的节奏渐渐变成一种关于结束与明天的隐喻。</p>
+            <div class="work-meta">
+              <span>时长 05:27</span>
+              <button class="like-btn" type="button" data-likes="196" aria-pressed="false">♡ 196</button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-cat="people">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=70" alt="午夜琪棋视频人物短片中加班后离开写字楼的人" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="work-tag">人物短片</span>
+            <h3>《写完这行代码就回家》</h3>
+            <p>一位工程师在夜里反复修改提交记录，我们在他的屏幕反光里拍下整栋楼的灯光逐一熄灭，直到只剩他这一格。</p>
+            <div class="work-meta">
+              <span>时长 07:03</span>
+              <button class="like-btn" type="button" data-likes="433" aria-pressed="false">♡ 433</button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-cat="essay">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="午夜琪棋视频光影随笔中的夜色与雾中城市轮廓" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="work-tag">光影随笔</span>
+            <h3>《雾把城市调低了音量》</h3>
+            <p>在能见度不足两百米的凌晨，用低饱和色调记录天桥、电线和慢慢亮起的第一盏窗，为午夜琪棋视频系列作收尾。</p>
+            <div class="work-meta">
+              <span>时长 03:48</span>
+              <button class="like-btn" type="button" data-likes="158" aria-pressed="false">♡ 158</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section id="journey" aria-labelledby="journey-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Our Journey</span>
+        <h2 id="journey-title">午夜琪棋视频的创作时间线</h2>
+        <p>从一台借来的相机，到稳定的夜间影像系列，我们把每一段路程都记录在案，方便新观众理解这支团队的方法与节奏。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2019-06">2019 年 6 月</time>
+          <h3>第一支午夜短片上線</h3>
+          <p>用手机拍摄的《回家路上》时长只有两分半，却定下了午夜琪棋视频此后坚持的固定机位与自然声风格。</p>
+        </li>
+        <li>
+          <time datetime="2021-03">2021 年 3 月</time>
+          <h3>“夜间十二人”系列启动</h3>
+          <p>团队开始系统性记录夜班工作者，第一次引入人物旁白与字幕卡，让画面之外的信息也能被读懂。</p>
+        </li>
+        <li>
+          <time datetime="2023-09">2023 年 9 月</time>
+          <h3>完成四十八城夜景采集</h3>
+          <p>借助一份城市夜间照明观察清单，午夜琪棋视频在两年间补齐了四十八个城市的街景素材，建立自有镜头库。</p>
+        </li>
+        <li>
+          <time datetime="2025-04">2025 年 4 月</time>
+          <h3>开设创作者公开课</h3>
+          <p>把夜景拍摄、环境声采集与极简剪辑方法整理成六节公开课，社区成员可免费回看并提交作业。</p>
+        </li>
+        <li>
+          <time datetime="2026-11">2026 年 11 月</time>
+          <h3>年度夜影企划筹备中</h3>
+          <p>面向社区征集三十秒午夜片段，入选作品将进入午夜琪棋视频年度合集，并附上拍摄者署名与手记。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section id="voices" class="bg-white" aria-labelledby="voices-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Voices</span>
+        <h2 id="voices-title">创作者与观众怎么说</h2>
+        <p>午夜琪棋视频的许多选题来自社区提问。我们把创作者自述与观众反馈放在一起，让作品之外的讨论也被保留下来。</p>
+      </div>
+      <div class="interview-grid">
+        <article class="interview-card">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=70" alt="午夜琪棋视频导演林琪的工作照" loading="lazy" width="200" height="200">
+          <h3>林琪</h3>
+          <p class="interview-role">导演 · 午夜琪棋视频主创</p>
+          <blockquote>“午夜的光很吝啬，所以每次取景都要更珍惜。我更喜欢让画面留一点黑，让观众自己走进去。”</blockquote>
+        </article>
+        <article class="interview-card">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=70" alt="午夜琪棋视频声音设计师周行的肖像" loading="lazy" width="200" height="200">
+          <h3>周行</h3>
+          <p class="interview-role">声音设计 · 环境声采集</p>
+          <blockquote>“很多观众说我们的片子安静，其实环境声一层都没少。只是我们保留的是夜里的呼吸，而不是噪声。”</blockquote>
+        </article>
+        <article class="interview-card">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=70" alt="午夜琪棋视频社区成员陈默的头像" loading="lazy" width="200" height="200">
+          <h3>陈默</h3>
+          <p class="interview-role">社区成员 · 投稿入选者</p>
+          <blockquote>“我按公开课说的把手机架在窗台，拍了三晚。第一次觉得普通的下班路也值得被认真记录。”</blockquote>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head" style="margin-inline:auto;text-align:center">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于午夜琪棋视频常见问题</h2>
+        <p>如果你刚接触我们的作品，下面几个问题能帮你更快了解这支团队的工作方式。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>午夜琪棋视频的作品主要拍什么？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>我们聚焦夜间的城市日常，包括夜班工作者、深夜街头的小摊、加班后的回家路以及雨雾天气里的光景。所有内容都基于真实场景，以短时长讲清一件小事。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>拍摄设备需要很专业吗？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>不需要。午夜琪棋视频的多数作品使用手机或小型微单完成，关键在于稳定取景、耐心等待与后期对环境声的处理。公开课里会分享完整的器材清单。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>可以投稿给午夜琪棋视频年度合集吗？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>可以。每年十一月开放征集，提交三十秒至三分钟的夜间片段与一段百字手记即可。入选后会收到邮件通知，并保留作者署名与个人主页链接。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>社区订阅多久更新一次？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>常态为每两周一封夜影简报，内容包括新片上线、幕后笔记与一个拍摄小练习。年度企划期间会加大频率，并在邮件中提供优先报名入口。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>作品可以转载或用于教学吗？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>非商业教学场景欢迎转载，注明午夜琪棋视频及原片名即可；商业用途请通过页面底部联系方式沟通授权，我们通常会在三个工作日内回复。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="container">
+      <div class="join">
+        <div>
+          <span class="eyebrow" style="color:#ffd0e2">Community</span>
+          <h2 id="join-title">订阅午夜琪棋视频夜影简报</h2>
+          <p>每两周一封，内容包含新片提醒、拍摄方法、城市夜景清单与年度企划投稿入口。我们不做促销推送，随时可以退订。</p>
+        </div>
+        <div>
+          <form class="join-form" id="join-form" novalidate>
+            <label for="join-email" class="skip-link">邮箱地址</label>
+            <input id="join-email" type="email" name="email" placeholder="输入你的邮箱地址" autocomplete="email" required>
+            <button class="btn btn-primary" type="submit">订阅</button>
+          </form>
+          <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true" style="width:32px;height:32px;font-size:.85rem">琪</span>午夜琪棋视频</div>
+        <p>专注夜间城市叙事的原创影像团队，用真实街景与细腻剪辑记录熄灯后的生活。午夜琪棋视频期待与你一起，把深夜拍成作品。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#works">影像作品</a></li>
+          <li><a href="#journey">创作历程</a></li>
+          <li><a href="#voices">创作者说</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容类型</h3>
+        <ul>
+          <li><a href="#works">街头纪实</a></li>
+          <li><a href="#works">人物短片</a></li>
+          <li><a href="#works">光影随笔</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与合作</h3>
+        <ul>
+          <li>邮箱：hello@wuyeqiqi.example</li>
+          <li>合作：授权、放映与联合企划</li>
+          <li>投稿：每年十一月开放征集</li>
+          <li><a href="#join">订阅夜影简报</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 午夜琪棋视频 · 保留所有权利</span>
+      <span>本站内容为原创影像团队展示，引用请注明出处</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="to-top" type="button" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "午夜琪棋视频",
+  "alternateName": "Midnight Qiqi Video",
+  "url": "https://www.wuyeqiqi.example/",
+  "description": "午夜琪棋视频是专注都市夜景短片与生活影像创作的原创团队，提供原创作品、幕后解析与创作者社区。",
+  "email": "hello@wuyeqiqi.example",
+  "foundingDate": "2019-06",
+  "knowsAbout": ["夜景影像", "原创短片", "街头纪实", "环境声设计"],
+  "sameAs": []
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('site-nav');
+  if(toggle && nav){
+    toggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.textContent = open ? '收起' : '菜单';
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent = '菜单';
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 作品类型筛选 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('.work-card');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      var f = btn.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      showToast('已筛选出 ' + shown + ' 部作品');
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      var count = liked ? base : base + 1;
+      btn.setAttribute('aria-pressed', liked ? 'false' : 'true');
+      btn.textContent = (liked ? '♡ ' : '♥ ') + count;
+      showToast(liked ? '已取消点赞' : '点赞成功，感谢支持');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        if(other !== q){
+          other.setAttribute('aria-expanded','false');
+          if(other.nextElementSibling) other.nextElementSibling.style.maxHeight = '';
+        }
+      });
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if(panel) panel.style.maxHeight = expanded ? '' : panel.scrollHeight + 'px';
+    });
+  });
+
+  /* 订阅表单 */
+  var form = document.getElementById('join-form');
+  var msg = document.getElementById('form-msg');
+  var email = document.getElementById('join-email');
+  if(form){
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var v = (email.value || '').trim();
+      var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+      if(!ok){
+        msg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+        msg.style.color = '#ffd0e2';
+        email.focus();
+        return;
+      }
+      msg.textContent = '订阅成功，夜影简报将发送至 ' + v;
+      msg.style.color = '#c7ffe0';
+      email.value = '';
+      showToast('订阅成功，欢迎加入午夜琪棋视频社区');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('to-top');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
